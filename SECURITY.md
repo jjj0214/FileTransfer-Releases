@@ -13,7 +13,7 @@ Please report vulnerabilities privately to the maintainers through a confidentia
 - The unsigned path requires an explicit publish-time acknowledgment and a separate Draft-to-Publish approval, plus exact version, file size, actual Authenticode status, final sidecar, and matching remote SHA-256 checks.
 - Master requires consent before an online/cached Setup is used, followed by the existing authenticated LAN transfer and Slave installation confirmation. Slave endpoints never download packages directly from GitHub.
 - Avoid disabling SmartScreen or antivirus as an installation workaround. An unknown publisher warning can appear for unsigned installers.
-- TightVNC's independent original 2.8.90 MSI is distributed under GPLv2 with full license and notices. Its matching GPL source ZIP must be alongside the binary in the same immutable public Release.
+- TightVNC's independent original version-matched MSI (2.8.91 from v1.2.292) is distributed under GPLv2 with full license and notices. Its matching GPL source ZIP must be alongside the binary in the same immutable public Release.
 - Never replace an immutable released asset. Publish a new version if a mistake needs correction.
 
 Independent Windows publisher authentication is not supplied by an unsigned release, even when an asset digest matches.
