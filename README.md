@@ -10,12 +10,15 @@ Historical stable releases through v1.2.265 contain four Slave-only assets. Unif
 - PIEFileTransferSlaveSetup-X.Y.Z.release.json — Slave product/version/size/SHA-256 and factual Authenticode status.
 - PIEFileTransferMasterSetup-X.Y.Z.exe — Windows x64 Master installer. Initial unified releases are **UNSIGNED**.
 - PIEFileTransferMasterSetup-X.Y.Z.release.json — Master product/version/size/SHA-256 and factual Authenticode status.
-- tightvnc-2.8.90-src-gpl.zip — complete corresponding TightVNC 2.8.90 GPLv2 source.
+- Exact corresponding TightVNC GPLv2 source ZIP: `tightvnc-2.8.90-src-gpl.zip` for v1.2.266–v1.2.291; `tightvnc-2.8.91-src-gpl.zip` from v1.2.292.
 - SHA256SUMS.txt — SHA-256 hashes covering both Setup EXEs, their metadata and GPL source.
 
-The Slave installer includes the original, unmodified TightVNC 2.8.90 x64 MSI as an independently installed component. The Master package includes the separately verified, unmodified application-private TightVNC 2.8.90 Viewer. The full GPLv2 license and notices are bundled. The corresponding source ZIP is made available next to the Setup EXE in the **same GitHub Release**.
+The Slave installer includes the original, unmodified TightVNC version-matched x64 MSI as an independently installed component. The Master package includes the separately verified, unmodified application-private TightVNC version-matched Viewer. The full GPLv2 license and notices are bundled. The corresponding source ZIP is made available next to the Setup EXE in the **same GitHub Release**.
+
+The v1.2.292 candidate uses .NET 10 and TightVNC 2.8.91. Existing v1.2.291 and older Master clients must be manually upgraded once or use a separately reviewed compatible transition before the new six-asset source contract is offered publicly.
 
 Official source: https://www.tightvnc.com/download/2.8.90/tightvnc-2.8.90-src-gpl.zip
+Official 2.8.91 source: https://www.tightvnc.com/download/2.8.91/tightvnc-2.8.91-src-gpl.zip
 
 ## Verify downloaded installers
 
